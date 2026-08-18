@@ -1,5 +1,5 @@
-##Install From Source
-##Install Python 3.7+
+# Install From Source
+# Install Python 3.7+
 ```
 $ sudo apt-get install python3 python3-venv
 or
